@@ -4,6 +4,29 @@
 # Dependencies: core/init.zsh
 
 # ============================================================================
+# Man Pages
+# ============================================================================
+
+# Colorize man pages for better readability
+# Source: https://boredzo.org/blog/archives/2016-08-15/colorized-man-pages-understood-and-customized
+man() {
+  env \
+    LESS_TERMCAP_mb=$'\e[1;31m' \
+    LESS_TERMCAP_md=$'\e[1;31m' \
+    LESS_TERMCAP_me=$'\e[0m' \
+    LESS_TERMCAP_se=$'\e[0m' \
+    LESS_TERMCAP_so=$'\e[1;44;33m' \
+    LESS_TERMCAP_ue=$'\e[0m' \
+    LESS_TERMCAP_us=$'\e[1;32m' \
+      man "$@"
+}
+# Color codes explained:
+# mb/md (bold/blinking): bold red (1;31m)
+# me/se/ue (end modes): reset (0m)
+# so (standout): bold yellow on blue background (1;44;33m)
+# us (underline): bold green (1;32m)
+
+# ============================================================================
 # Directory Navigation
 # ============================================================================
 
