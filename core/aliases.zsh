@@ -19,11 +19,17 @@ alias -- -='cd -'
 # File Listing
 # ============================================================================
 
+# Note: Oh-My-Zsh already sets 'ls' with color flags
+# These aliases build on top of that
+
 # List in long format
 alias l='ls -lh'
 
 # List all files including hidden
 alias la='ls -lAh'
+
+# List in long format with all files
+alias ll='ls -lAh'
 
 # List only directories
 alias lsd='ls -ld *(/)'
