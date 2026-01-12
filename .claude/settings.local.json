@@ -1,0 +1,9 @@
+{
+  "permissions": {
+    "allow": [
+      "Bash(bash -c 'zsh -i -c \"\"\"\"type mkcd && type reload && type zsh-update\"\"\"\"')",
+      "Bash(git init:*)",
+      "Bash(git add:*)"
+    ]
+  }
+}

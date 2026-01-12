@@ -1,0 +1,25 @@
+# Private/sensitive configurations
+private/*.zsh
+!private/.gitkeep
+!private/README.md
+
+# Cache and runtime files
+cache/*
+!cache/.gitkeep
+
+# OS-specific
+.DS_Store
+*.swp
+*.swo
+*~
+
+# Local overrides
+local.zsh
+secrets.zsh
+
+# Backup files
+*.backup
+*.bak
+
+# Oh-My-Zsh completion cache
+.zcompdump*
