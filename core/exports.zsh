@@ -48,11 +48,8 @@ export LC_ALL="${LC_ALL:-en_US.UTF-8}"
 # Colors
 # ============================================================================
 
-# Enable colors in ls (if not already set by OS-specific config)
-export CLICOLOR=1
-
-# Define colors for ls
-export LSCOLORS=ExFxBxDxCxegedabagacad
+# Note: Oh-My-Zsh sets CLICOLOR and LSCOLORS automatically
+# Only set if needed for non-Oh-My-Zsh environments
 
 # Enable colored output for grep
 export GREP_COLOR='1;32'

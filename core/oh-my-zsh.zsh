@@ -35,11 +35,3 @@ fi
 
 # Post-load customizations
 # (This section runs after Oh-My-Zsh is loaded, allowing you to override its settings)
-
-# Override Oh-My-Zsh's LSCOLORS with better visibility
-# Format: directory, symlink, socket, pipe, executable, block, char, setuid, setgid, sticky, other-writable
-# Colors: a=black, b=red, c=green, d=brown, e=blue, f=magenta, g=cyan, h=light grey, x=default
-# Uppercase = bold
-export LSCOLORS="ExGxFxdaCxDaDahbadacec"  # Better colors for visibility
-# Or use the Oh-My-Zsh default (commented out to show what it was):
-# export LSCOLORS="Gxfxcxdxbxegedabagacad"
