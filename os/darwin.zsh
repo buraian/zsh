@@ -98,10 +98,13 @@ fi
 # macOS-Specific Environment Variables
 # ============================================================================
 
-# Use GNU tools if installed via Homebrew (prefer GNU versions)
-if [[ -d "/opt/homebrew/opt/coreutils/libexec/gnubin" ]]; then
-  add_to_path "/opt/homebrew/opt/coreutils/libexec/gnubin"
-fi
+# NOTE: GNU coreutils can be added to PATH, but it changes ls behavior
+# If you want GNU ls, uncomment the lines below AND update the ls alias
+# if [[ -d "/opt/homebrew/opt/coreutils/libexec/gnubin" ]]; then
+#   add_to_path "/opt/homebrew/opt/coreutils/libexec/gnubin"
+#   # Override Oh-My-Zsh's ls alias to use GNU ls flags
+#   alias ls='ls --color=auto'
+# fi
 
 # Set BROWSER for macOS
 export BROWSER="open"
