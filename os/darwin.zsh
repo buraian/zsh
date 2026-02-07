@@ -28,6 +28,13 @@ if command_exists fnm; then
   eval "$(fnm env --use-on-cd)"
 fi
 
+# pyenv (Python environment manager)
+if command_exists pyenv; then
+  export PYENV_ROOT="$HOME/.pyenv"
+  [[ -d $PYENV_ROOT/bin ]] && export PATH="$PYENV_ROOT/bin:$PATH"
+  eval "$(pyenv init - zsh)"
+fi
+
 # ============================================================================
 # Application Paths
 # ============================================================================
